@@ -1,0 +1,18 @@
+{
+  "name": "doomsday-notifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/notifier.js",
+    "check": "node src/notifier.js --once",
+    "test-email": "node src/notifier.js --test-email"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.7",
+    "playwright-core": "^1.66.0"
+  }
+}
